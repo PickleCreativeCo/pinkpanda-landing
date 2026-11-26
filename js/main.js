@@ -47,7 +47,7 @@
       var pounds = pence / 100;
       return "\u00a3" + (pounds % 1 === 0 ? pounds : pounds.toFixed(2));
     };
-    var handles = ["cap", "bottle"];
+    var handles = ["cap", "bottle", "socks"];
     handles.forEach(function (handle) {
       fetch(SHOP_URL + "/products/" + handle + ".js")
         .then(function (r) { return r.ok ? r.json() : null; })
