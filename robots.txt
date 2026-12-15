@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://pinkpandafitness.com/sitemap.xml
+Sitemap: https://www.pinkpandafitness.com/sitemap.xml
