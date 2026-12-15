@@ -285,6 +285,26 @@ p {
 }
 
 /* ---------------------------------------------------------------
+   Brand film: full-width silent loop between hero and pillars
+--------------------------------------------------------------- */
+
+.film {
+  position: relative;
+  z-index: 1;
+  background: var(--ground);
+  line-height: 0;
+}
+
+.film__video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  max-height: 100vh;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+/* ---------------------------------------------------------------
    Email forms
 --------------------------------------------------------------- */
 

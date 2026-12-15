@@ -11,6 +11,7 @@ $mime = @{
   ".svg" = "image/svg+xml"; ".ico" = "image/x-icon"
   ".webmanifest" = "application/manifest+json"
   ".txt" = "text/plain"; ".xml" = "application/xml"
+  ".mp4" = "video/mp4"
 }
 
 while ($listener.IsListening) {

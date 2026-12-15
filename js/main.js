@@ -23,6 +23,29 @@
     });
   }
 
+  // ---- Brand film ----------------------------------------------------
+  // Pause the loop for anyone who has asked their device for reduced
+  // motion, and while it is off screen so it isn't decoding for nothing.
+  var film = document.querySelector(".film__video");
+  if (film) {
+    var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)");
+    var playFilm = function () {
+      var p = film.play();
+      if (p && p.catch) p.catch(function () {});
+    };
+    if (reduce && reduce.matches) {
+      film.removeAttribute("autoplay");
+      film.pause();
+    } else if ("IntersectionObserver" in window) {
+      new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) playFilm();
+          else film.pause();
+        });
+      }).observe(film);
+    }
+  }
+
   // ---- Products carousel ---------------------------------------------
   var track = document.querySelector(".products__track");
   if (track) {
